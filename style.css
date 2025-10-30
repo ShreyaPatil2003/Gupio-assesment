@@ -1,0 +1,45 @@
+
+:root {
+    --bg-color:white;
+    --text-color:black;
+    --primary-color: red;
+}
+
+ {
+    --bg-color: #2c2c2c;
+    --text-color: #f4f4f4;
+    --primary-color: #90caf9;
+ }
+
+body {
+    font-family:'Times New Roman', Times, serif
+    background-color: var(--bg-color);
+    color: var(--text-color);
+    margin: 0;
+    transition: background-color 0.3s, color 0.3s;
+
+
+main {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 40px;
+    padding: 20px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+
+@media (min-width: 768px) {
+    main {
+        
+        grid-template-columns: 1fr 3fr;
+        
+    }
+}
+
+
+ div {
+    display: flex;
+    flex-wrap: wrap; 
+    gap: 10px;
+}
